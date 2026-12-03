@@ -1,8 +1,12 @@
 # Iris Veri Seti Üzerinde PCA Analizi ve AOP Tabanlı Performans İzleme
 
-Bu proje, makine öğrenmesinde boyut indirgeme amacıyla kullanılan **Temel Bileşenler Analizi (PCA)** yöntemini **Iris veri seti** üzerinde uygular ve tüm uygulama sürecini **Aspect Oriented Programming (AOP)** yaklaşımıyla izler, doğrular, loglar ve performans açısından analiz eder.
+**Proje Ekibi:**
+* **Ömer Kurç** - 1250505038
+* **Muhammet Mert Oruç** - 1250505077
 
 ---
+
+Bu proje, makine öğrenmesinde boyut indirgeme amacıyla kullanılan **Temel Bileşenler Analizi (PCA)** yöntemini **Iris veri seti** üzerinde uygular ve tüm uygulama sürecini **Aspect Oriented Programming (AOP)** yaklaşımıyla izler, doğrular, loglar ve performans açısından analiz eder.
 
 ## Projenin Amacı ve Kapsamı
 
@@ -20,15 +24,12 @@ Java Dynamic Proxy (`InvocationHandler`) kullanılarak servis çağrıları merk
 * **Hata Yönetimi:** Çalışma zamanında oluşan istisnalar yakalanarak `ERROR` seviyesinde loglanır ve performans tablosuna kaydedilir.
 * **Performans Metriklerinin Toplanması:** Tüm metod çağrılarına ait süre (ms), bellek değişimi (KB) ve durum bilgileri tablo halinde raporlanır.
 
----
-
 ## Kurulum ve Çalıştırma
 
 ### Gereksinimler
 * Java Development Kit (JDK) 11 veya üzeri
 
 ### Derleme ve Çalıştırma Komutları
-
 ```bash
 javac -encoding UTF-8 IrisPcaAopApp.java
 java -Dfile.encoding=UTF-8 IrisPcaAopApp
